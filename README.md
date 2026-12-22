@@ -2,7 +2,11 @@
 
 **স্তর:** Engines 1 (থার্মোডায়নামিক্স ও ইন্টারনাল কম্বাশন ইঞ্জিন)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: তাপ থেকে গতি — Thermodynamics ও 4-Stroke IC Engine কীভাবে কাজ করে](./02-2stroke-and-4stroke-ic/lesson-01-thermodynamics-and-4stroke-ic-engine.md) | [Audio / Read-Aloud Script](./02-2stroke-and-4stroke-ic/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-thermodynamics-core/` — তাপগতিবিদ্যার সূত্র, Otto/Diesel/Carnot Cycle ও Efficiency
 * `02-2stroke-and-4stroke-ic/` — পিস্টন, ক্র্যাঙ্কশ্যাফ্ট, ভালভ টাইমিং, ইগনিশন ও ফুয়েল ইনজেকশন
 * `03-diesel-and-turbocharging/` — কম্প্রেশন ইগনিশন, Turbocharger, Supercharger ও কুলিং সিস্টেম
