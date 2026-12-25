@@ -1,9 +1,10 @@
 # Part 08: Engines — IC & Thermal (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, এবং `Cooling & Lubrication` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication` এবং `Carburetor vs EFI` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
 - **Lesson 01:** [Thermodynamics ও 4-Stroke IC Engine](02-2stroke-and-4stroke-ic/lesson-01-thermodynamics-and-4stroke-ic-engine.md) | [অডিও স্ক্রিপ্ট](02-2stroke-and-4stroke-ic/lesson-01-audio-script.txt)
 - **Lesson 02:** [2-Stroke, Diesel Engine ও Turbocharger](03-diesel-and-turbocharging/lesson-02-2stroke-diesel-and-turbocharger.md) | [অডিও স্ক্রিপ্ট](03-diesel-and-turbocharging/lesson-02-audio-script.txt)
 - **Lesson 03:** [ইঞ্জিন ঠান্ডা রাখা, লুব্রিকেশন ও কেন ইঞ্জিন ওভারহিট হয়? — Radiator, Oil & Thermal Efficiency](04-cooling-and-efficiency/lesson-03-cooling-lubrication-and-why-engines-overheat.md) | [অডিও স্ক্রিপ্ট](04-cooling-and-efficiency/lesson-03-audio-script.txt)
+- **Lesson 04:** [Carburetor বনাম EFI (Fuel Injection) ও Spark Timing](05-fuel-injection-and-ignition/lesson-04-carburetor-vs-efi-and-spark-timing.md) | [অডিও স্ক্রিপ্ট](05-fuel-injection-and-ignition/lesson-04-audio-script.txt)
