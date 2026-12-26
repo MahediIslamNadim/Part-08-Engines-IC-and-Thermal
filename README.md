@@ -1,6 +1,6 @@
 # Part 08: Engines — IC & Thermal (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication`, `EFI`, `Clutch & Gearbox`, `Hybrid Engines`, এবং `Engine Diagnostics & OBD-II` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication`, `EFI`, `Clutch & Gearbox`, `Hybrid Engines`, `Engine Diagnostics & OBD-II`, এবং `Stirling Engine, Steam Turbine & Alternative Fuels` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [Clutch, Gearbox, Torque ও Horsepower](06-transmission-and-torque/lesson-05-clutch-gearbox-torque-and-horsepower.md) | [অডিও স্ক্রিপ্ট](06-transmission-and-torque/lesson-05-audio-script.txt)
 - **Lesson 06:** [Hybrid Engine, Catalytic Converter ও Carnot Limit](07-hybrid-and-emissions/lesson-06-hybrid-engines-catalytic-converter-and-thermal-limits.md) | [অডিও স্ক্রিপ্ট](07-hybrid-and-emissions/lesson-06-audio-script.txt)
 - **Lesson 07:** [Engine Diagnostics, Compression Test ও OBD-II](08-engine-diagnostics-and-maintenance/lesson-07-engine-diagnostics-compression-obd2-and-maintenance.md) | [অডিও স্ক্রিপ্ট](08-engine-diagnostics-and-maintenance/lesson-07-audio-script.txt)
+- **Lesson 08:** [Stirling Engine, Steam Turbine, Biogas ও ভবিষ্যতের জ্বালানি](09-alternative-fuels-and-power-cycles/lesson-08-stirling-engine-steam-turbine-and-alternative-fuels.md) | [অডিও স্ক্রিপ্ট](09-alternative-fuels-and-power-cycles/lesson-08-audio-script.txt)
