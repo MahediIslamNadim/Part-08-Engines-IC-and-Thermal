@@ -1,6 +1,6 @@
 # Part 08: Engines — IC & Thermal (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication`, `EFI` এবং `Clutch, Gearbox & Torque` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication`, `EFI`, `Clutch & Gearbox`, এবং `Hybrid Engines & Emissions` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [ইঞ্জিন ঠান্ডা রাখা, লুব্রিকেশন ও কেন ইঞ্জিন ওভারহিট হয়? — Radiator, Oil & Thermal Efficiency](04-cooling-and-efficiency/lesson-03-cooling-lubrication-and-why-engines-overheat.md) | [অডিও স্ক্রিপ্ট](04-cooling-and-efficiency/lesson-03-audio-script.txt)
 - **Lesson 04:** [Carburetor বনাম EFI (Fuel Injection) ও Spark Timing](05-fuel-injection-and-ignition/lesson-04-carburetor-vs-efi-and-spark-timing.md) | [অডিও স্ক্রিপ্ট](05-fuel-injection-and-ignition/lesson-04-audio-script.txt)
 - **Lesson 05:** [Clutch, Gearbox, Torque ও Horsepower](06-transmission-and-torque/lesson-05-clutch-gearbox-torque-and-horsepower.md) | [অডিও স্ক্রিপ্ট](06-transmission-and-torque/lesson-05-audio-script.txt)
+- **Lesson 06:** [Hybrid Engine, Catalytic Converter ও Carnot Limit](07-hybrid-and-emissions/lesson-06-hybrid-engines-catalytic-converter-and-thermal-limits.md) | [অডিও স্ক্রিপ্ট](07-hybrid-and-emissions/lesson-06-audio-script.txt)
