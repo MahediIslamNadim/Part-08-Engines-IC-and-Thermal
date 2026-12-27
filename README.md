@@ -1,6 +1,6 @@
 # Part 08: Engines — IC & Thermal (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication`, `EFI`, `Clutch & Gearbox`, `Hybrid Engines`, `Engine Diagnostics & OBD-II`, `Stirling Engine, Steam Turbine & Alternative Fuels`, এবং `Refrigerator, AC & Heat Pump Thermodynamics` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Thermodynamics`, `4-Stroke`, `2-Stroke`, `Diesel`, `Turbocharger`, `Cooling & Lubrication`, `EFI`, `Clutch & Gearbox`, `Hybrid Engines`, `Engine Diagnostics & OBD-II`, `Stirling Engine, Steam Turbine & Alternative Fuels`, `Refrigerator, AC & Heat Pump Thermodynamics`, এবং `Generators, Cogeneration (CHP) & Thermal Energy Storage` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [Engine Diagnostics, Compression Test ও OBD-II](08-engine-diagnostics-and-maintenance/lesson-07-engine-diagnostics-compression-obd2-and-maintenance.md) | [অডিও স্ক্রিপ্ট](08-engine-diagnostics-and-maintenance/lesson-07-audio-script.txt)
 - **Lesson 08:** [Stirling Engine, Steam Turbine, Biogas ও ভবিষ্যতের জ্বালানি](09-alternative-fuels-and-power-cycles/lesson-08-stirling-engine-steam-turbine-and-alternative-fuels.md) | [অডিও স্ক্রিপ্ট](09-alternative-fuels-and-power-cycles/lesson-08-audio-script.txt)
 - **Lesson 09:** [ফ্রিজ, AC ও Heat Pump — তাপ উল্টো দিকে সরিয়ে ঠান্ডা করার থার্মোডাইনামিক্স (COP > 1 জাদু!)](10-heat-pumps-refrigeration-and-hvac/lesson-09-refrigerator-ac-heat-pump-and-reverse-carnot-cycle.md) | [অডিও স্ক্রিপ্ট](10-heat-pumps-refrigeration-and-hvac/lesson-09-audio-script.txt)
+- **Lesson 10:** [Generator, Cogeneration (CHP) ও Thermal Energy Storage — বর্জ্য তাপকে সম্পদে রূপান্তর](11-generators-cogeneration-and-thermal-storage/lesson-10-power-generators-cogeneration-chp-and-thermal-energy-storage.md) | [অডিও স্ক্রিপ্ট](11-generators-cogeneration-and-thermal-storage/lesson-10-audio-script.txt)
